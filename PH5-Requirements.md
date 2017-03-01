@@ -35,3 +35,4 @@ These requirements are specifically for centOS 7 as CentOS 7 is the recommended 
 * pip install vispy
 
 Hdfview can be downloaded from the hdfgroup website and can be useful (but very slow) in viewing PH5 files.
+
