@@ -4,7 +4,7 @@ PH5 is built using multiple hdf5 files. It contains a master.ph5 file and a numb
 
 
 * Master.ph5
-    * Experiment_g
+    * [Experiment_g](https://github.com/PIC-IRIS/PH5/wiki/Experiment-group)
     * Maps_g
     * Receivers_g
         * Das_g_xxxx
