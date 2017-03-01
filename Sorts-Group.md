@@ -77,6 +77,37 @@ The sorts group is the heart of PH5. It contains the experiment and event geomet
         * depth 
             * value_d [float 64]
             * units_s [string 16]
+    * Offset_t_XXX_XXX [There should be an offset table for each array and event table combination]
+        * event_id_s [string 16]
+        * receiver_id_s [string 16]
+        * azimuth
+            * value_d [float 64]
+            * units_s [string 16]
+        * offset
+            * value_d [float 64]
+            * units_s [string 16]
+    * Sort_t
+        * event_id_s [string 16]
+        * array_name_s [string 16]
+        * array_t_name_s [string 16]
+        * description_s [string 1024]
+        * start_time
+            * ascii_s [string 32]
+            * epoch_l [int 64]
+            * micro_seconds_i [int 32]
+            * type_s [string 8]
+        * end_time
+            * ascii_s [string 32]
+            * epoch_l [int 64]
+            * micro_seconds_i [int 32]
+            * type_s [string 8]
+        * time_stamp
+            * ascii_s [string 32]
+            * epoch_l [int 64]
+            * micro_seconds_i [int 32]
+            * type_s [string 8]
+
+
 
         
   
