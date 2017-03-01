@@ -15,7 +15,8 @@ PH5 is a unified archiving format designed to make archival and retrieval of dat
 
 
 
-[PH5 Requirements](https://github.com/PIC-IRIS/PH5/wiki/PH5-Requirements)
+[PH5 Requirements and Installation](https://github.com/PIC-IRIS/PH5/wiki/PH5-Requirements)
+[PH5 Structure Description](https://github.com/PIC-IRIS/PH5/wiki/PH5-Structure)
 
 
 
