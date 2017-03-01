@@ -13,6 +13,8 @@ The sorts group is the heart of PH5. It contains the experiment and event geomet
         * seed_orientation_code_s [string 8]
         * seed_location_code_s [string 8]
         * seed_station_name_s [string 16]
+        * sample_rate_i [int 16]
+        * sample_rate_multiplier [int 16]
         * location
             * coordinate_system_s [string 32]
             * projection_s [string 32]
