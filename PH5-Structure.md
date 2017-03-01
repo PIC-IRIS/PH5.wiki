@@ -9,6 +9,6 @@ PH5 is built using multiple hdf5 files. It contains a master.ph5 file and a numb
     * [Receivers_g](https://github.com/PIC-IRIS/PH5/wiki/Receivers-Group)
     * [Reports_g](https://github.com/PIC-IRIS/PH5/wiki/Reports-Group)
     * [Responses_g](https://github.com/PIC-IRIS/PH5/wiki/Responses-Group)
-    * Sorts_g
+    * [Sorts_g](https://github.com/PIC-IRIS/PH5/wiki/Sorts-Group)
 
     
