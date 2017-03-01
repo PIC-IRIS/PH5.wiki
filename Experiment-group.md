@@ -5,6 +5,7 @@ The Experiment_g contains a table holding all of the high level metadata to desc
 * Experiment_g
     * Experiment_t
         * experiment_id_s [string 8]
+        * net_code_s [string 8]
         * nickname_s [string 32]
         * longname_s [string 256]
         * PIs_s [string 1024]
