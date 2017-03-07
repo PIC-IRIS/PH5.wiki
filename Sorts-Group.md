@@ -49,7 +49,7 @@ The sorts group is the heart of PH5. It contains the experiment and event geomet
             * model_s [string 64]
             * manufacturer_s [string 64]
             * notes_s [string 1024]
-    * Event_t_XXX [The event table holds information about shots or other events. YOu may have multiple event tables]
+    * Event_t_XXX [The event table holds information about shots or other events. You may have multiple event tables]
         * id_s [string 16]
         * description_s [string 1024]
         * location
