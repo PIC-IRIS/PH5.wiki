@@ -15,6 +15,7 @@ These requirements are specifically for centOS 7 as CentOS 7 is the recommended 
 * yum install qtwebkit
 * yum install geos-devel
 * yum install libpng-devel
+* yum install tk
 * yum install tk-devel
 * yum install libxml2-devel
 * yum install libxslt-devel
