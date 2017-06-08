@@ -8,7 +8,7 @@ These requirements are specifically for centOS 7 as CentOS 7 is the recommended 
 * yum install atlas-devel
 * yum install proj-devel
 * yum install qt4
-* yum install PyQt-devel
+* yum install PyQt4-devel
 * yum install cmake
 * hdf5 (install from source)
 * yum install qt-mobility
