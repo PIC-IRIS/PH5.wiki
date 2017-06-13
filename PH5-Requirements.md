@@ -10,7 +10,7 @@ These requirements are specifically for centOS 7 as CentOS 7 is the recommended 
 * yum install qt4
 * yum install PyQt4-devel
 * yum install cmake
-* hdf5 (install from source)
+* yum install hdf5-devel
 * yum install qt-mobility
 * yum install qtwebkit
 * yum install PyQt4-webkit
