@@ -13,10 +13,12 @@ These requirements are specifically for centOS 7 as CentOS 7 is the recommended 
 * hdf5 (install from source)
 * yum install qt-mobility
 * yum install qtwebkit
+* yum install PyQt4-webkit
 * yum install geos-devel
 * yum install libpng-devel
 * yum install tk
 * yum install tk-devel
+* yum install tkinter
 * yum install libxml2-devel
 * yum install libxslt-devel
 
