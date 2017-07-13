@@ -1,6 +1,6 @@
 ### Welcome to the PH5 wiki. ###
 
-This wiki will contain information on requirements, installing PH5 as well as the underlying structure of PH5.
+This wiki will contain information on requirements as well as the underlying structure of PH5. For installation instructions please see the PH5 [README.md](https://github.com/PIC-IRIS/PH5/blob/master/README.md) file.
 
 ### What is PH5 ###
 PH5 is the PASSCAL recommended archival format for active, passive, and mixed source data sets. PASSCAL has transitioned to PH5, PASSCAL's implementation of the hierarchical data format, version 5 (HDF5) data model, as the preferred archival format. The strengths of HDF5 make it an attractive model for an active source archival data format.
