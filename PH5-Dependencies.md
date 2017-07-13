@@ -1,4 +1,4 @@
-These system requirements are specifically for CentOS. CentOS is our recommended platform for running PH5. The environment.yml file referenced should be used to create an Anaconda Python virtual environment.
+These system requirements are specifically for CentOS. CentOS is our recommended operating system for running PH5. The environment.yml file referenced should be used to create an Anaconda Python virtual environment.
 
 ### System Requirements:
 * yum install epel-release
