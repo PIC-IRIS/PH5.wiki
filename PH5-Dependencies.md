@@ -1,4 +1,3 @@
-# PH5 Requirements #
 These requirements are specifically for centOS 7 as CentOS 7 is the recommended platform. If you are using ubuntu replace 'yum' commands with apt-get. The environment.yml file referenced should be used to create an Anaconda Python virtual environment.
 
 ### System Dependencies:
