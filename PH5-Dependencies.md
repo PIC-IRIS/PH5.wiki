@@ -1,6 +1,6 @@
-These requirements are specifically for centOS 7 as CentOS 7 is the recommended platform. If you are using ubuntu replace 'yum' commands with apt-get. The environment.yml file referenced should be used to create an Anaconda Python virtual environment.
+These system requirements are specifically for CentOS. CentOS is our recommended platform for running PH5. The environment.yml file referenced should be used to create an Anaconda Python virtual environment.
 
-### System Dependencies:
+### System Requirements:
 * yum install epel-release
 * yum install python-devel
 * yum install lapack-devel
