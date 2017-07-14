@@ -16,7 +16,7 @@ For active source experiments, the PH5 Dataselect service also provides a new re
 The PH5 Web Services are designed to work with the majority of existing FDSN web service clients, such as [irisFetch.m](http://ds.iris.edu/ds/nodes/dmc/software/downloads/irisFetch.m/), [FetchData](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki), [FetchMetadata](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki) and [ObsPy](https://github.com/obspy/obspy/wiki).
 
 ## Requesting data with ObsPy
-"[ObsPy](https://github.com/obspy/obspy/wiki)is an open-source project dedicated to provide a Python framework for processing seismological data." Below are some examples of how ObsPy can be used to make HTTP POST requests to the PH5 Dataselect and Station Web Services.
+[ObsPy](https://github.com/obspy/obspy/wiki) is an open-source project dedicated to provide a Python framework for processing seismological data. Below are some examples of how ObsPy can be used to make HTTP POST requests to the PH5 Dataselect and Station Web Services.
 
 ### PH5 Dataselect Web Service Request with ObsPy
 ```
