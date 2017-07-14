@@ -16,7 +16,7 @@ For active source experiments, the PH5 Dataselect service also provides a new re
 The PH5 Web Services are designed to work with the majority of existing FDSN web service clients, such as [irisFetch.m](http://ds.iris.edu/ds/nodes/dmc/software/downloads/irisFetch.m/), [FetchData](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki), [FetchMetadata](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki) and [ObsPy](https://github.com/obspy/obspy/wiki).
 
 ## Running on a local experiment
-At the lowest level the PH5 Dataselect, Station, and Event Web Services use the /ph5/clients/ph5tomsAPI.py, /ph5/clients/ph5tostationxml.py, and /ph5/clients/ph5toevent.py modules. These python modules can be imported or run as command line scripts to implement the core web services extraction code on a local PH5 experiment.
+The PH5 Dataselect, Station, and Event Web Services use the ph5.clients.ph5tomsAPI, ph5.clients.ph5tostationxml.py, and ph5.clients.ph5toevent modules for data extraction. These python modules can be imported or run as command line scripts to implement the core web services extraction code on a local PH5 experiment.
 
 
 
