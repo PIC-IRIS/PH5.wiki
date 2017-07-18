@@ -2,9 +2,9 @@ The [IRIS DMC](http://ds.iris.edu/ds/nodes/dmc/) in collaboration with the [IRIS
 
 | Service        | Web Service Location                       | Description                                 |
 | -------------- | ------------------------------------------ | ------------------------------------------- |
-| ph5-dataselect | http://service.iris.edu/ph5ws/dataselect/1 | Return time series data in miniSEED and SAC format |
-| ph5-station    | http://service.iris.edu/ph5ws/station/1      | Return station metadata in FDSN StationXML version 1.0 and IRIS Text format |
-| ph5-event      | http://service.iris.edu/ph5ws/event/1        | Return controlled source event metadata in QuakeML version 1.2 and IRIS ShotText format |
+| ph5ws-dataselect | http://service.iris.edu/ph5ws/dataselect/1 | Return time series data in miniSEED and SAC format |
+| ph5ws-station    | http://service.iris.edu/ph5ws/station/1      | Return station metadata in FDSN StationXML version 1.0 and IRIS Text format |
+| ph5ws-event      | http://service.iris.edu/ph5ws/event/1        | Return controlled source event metadata in QuakeML version 1.2 and IRIS ShotText format |
 
 For accessing station and event metadata, the PH5 Station and PH5 Event Web Services are provided. The PH5 Station Web Service offers station metadata formatted as FDSN StationXML or IRIS StationTXT. Similarly, the PH5 Event Web Service offers event metadata in both QuakeML and in a new pipe delimited IRIS ShotText format. 
 
