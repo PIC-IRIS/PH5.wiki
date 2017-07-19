@@ -14,7 +14,7 @@ After downloading the installer from https://www.continuum.io/downloads execute 
 
 ## Installing PH5
 
-Below are instructiosn for installing PH5 with Anaconda. PH5 has several [system requirements](https://github.com/PIC-IRIS/PH5/wiki/PH5-Requirements) that are necessary for installation. If you are using Anaconda these system requirements are preinstalled with Anaconda, making for a much simpler installation.
+Below are instructions for installing PH5 with Anaconda. PH5 has several [system requirements](https://github.com/PIC-IRIS/PH5/wiki/PH5-Requirements) that are necessary for installation. If you are using Anaconda these system requirements are preinstalled with Anaconda, making for a much simpler installation.
 
 ### Installing PH5 from source
 * Open a terminal.
@@ -25,12 +25,12 @@ Below are instructiosn for installing PH5 with Anaconda. PH5 has several [system
 * Source the newly created ph5 environment by running `source activate ph5`
 * Install the PH5 python package by running `python setup.py install` in the cloned PH5 project root directory.
 
-### Special Obspy Instructions
-Currently PH5 uses a development branch of obspy that will not be official until obspy 1.10.
+### Special ObsPy Instructions
+Currently PH5 uses a development branch of obspy that will not be official until ObSpy 1.1.0.
 In order to install this special branch you must do the following:
 * Open a terminal
 * Run `git clone https://github.com/obspy/obspy.git -b RESPtoInventoryResponse`
-* Run `python setup.py install` inside the obspy root directory to install new version of obspy
+* Run `python setup.py install` inside the ObsPy root directory to install new version of ObsPy
 
 
 ## Running PH5 Command Line Tools
