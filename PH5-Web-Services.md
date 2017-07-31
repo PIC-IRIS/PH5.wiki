@@ -23,7 +23,7 @@ The PH5 Web Services are designed to work with the majority of existing FDSN web
 from obspy.clients import fdsn
 from obspy import UTCDateTime
 
-DATASELECT = 'http://service.iris.edu/ph5wsbeta/dataselect/1'
+DATASELECT = 'http://service.iris.edu/ph5ws/dataselect/1'
 c = fdsn.client.Client('http://service.iris.edu',
                        service_mappings={
                            'dataselect': DATASELECT
