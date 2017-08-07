@@ -14,3 +14,4 @@
   * [Reports Group](https://github.com/PIC-IRIS/PH5/wiki/Reports-Group)
 ### PH5 Modules Description
 * [Data/Metadata Ingestion](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-Ingestion)
+* [Data/Metadata QC](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-QC)
