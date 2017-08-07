@@ -15,3 +15,5 @@
 ### PH5 Modules Description
 * [Data/Metadata Ingestion](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-Ingestion)
 * [Data/Metadata QC](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-QC)
+* [Editing and Manipulation](https://github.com/PIC-IRIS/PH5/wiki/PH5-Editing-and-Manipulation)
+
