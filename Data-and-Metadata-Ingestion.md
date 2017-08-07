@@ -1,6 +1,6 @@
 | Program       | Description   | 
 | ------------- |-------------|
-| Pforma    | Load raw data files into a family of ph5 files. Works with texan raw, rt-130 raw, and fairfield SEG-D files. Runs conversions in parallel to process largish data sets. To process a small data set use the command line programs | 
+| pforma    | Load raw data files into a family of ph5 files. Works with texan raw, rt-130 raw, and fairfield SEG-D files. Runs conversions in parallel to process largish data sets. To process a small data set use the command line programs | 
 | 125a2ph5    | A command line program to load RefTek texan 125a TRD files into a family of ph5 files.      | 
 | 130toph5 | A command line program to load raw RefTek rt-130 data into a family of ph5 files.     |
 | graotoph5 | A command line program to load MSEED data into a family of ph5 files. Can also read using web services.      |
