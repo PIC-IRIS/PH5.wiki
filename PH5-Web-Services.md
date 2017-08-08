@@ -47,7 +47,7 @@ c = fdsn.client.Client('http://service.iris.edu',
                        },
                        debug=True
                       )
-stream = c.get_stations(network='YW', station='100?,50?', 
+inventory = c.get_stations(network='YW', station='100?,50?', 
                         location='--,01', channel='DPZ,HHZ', level=channel',
                         starttime=UTCDateTime('2016-06-24T00:00:00'),
                         endtime=UTCDateTime('2016-06-24T01:00:00'))
