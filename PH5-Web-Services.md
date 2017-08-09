@@ -18,7 +18,7 @@ The PH5 Web Services are designed to work with the majority of existing FDSN web
 ## Requesting data with ObsPy
 [ObsPy](https://github.com/obspy/obspy/wiki) is an open-source project dedicated to provide a Python framework for processing seismological data. 
 
-Below are some examples of how ObsPy can be used to make requests to the PH5 Dataselect, Station, and Event Web Services. For information on how to request active source data as a common shot gather, see the following [Common Shot Gather Example](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services-Shot-Gather).
+Below are some examples of how ObsPy can be used to make requests to the PH5 Dataselect, Station, and Event Web Services. For information on how to request active source data as a common shot gather, see the [Common Shot Gather Example](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services-Shot-Gather).
 
 ### PH5 Dataselect Web Service Request with ObsPy
 ```python
