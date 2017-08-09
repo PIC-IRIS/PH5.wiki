@@ -66,6 +66,6 @@ stream.traces.sort(key=lambda x: x.stats.distance)
 stream.plot(type='section',
             size=(800, 1024))
 ```
-Running this code will produce the following plot:
+Running this code produces the following plot:
 
 ![Shot Gather for Event 5011](https://user-images.githubusercontent.com/20054276/29145475-2cfd18cc-7d12-11e7-9325-0d5916103c36.png)
