@@ -66,5 +66,6 @@ stream.traces.sort(key=lambda x: x.stats.distance)
 stream.plot(type='section',
             size=(800, 1024))
 ```
-This cod
+This will produce the following plot:
+
 
