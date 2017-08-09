@@ -6,7 +6,7 @@ The [IRIS DMC](http://ds.iris.edu/ds/nodes/dmc/) in collaboration with the [IRIS
 | ph5ws-station    | http://service.iris.edu/ph5ws/station/1      | Return station metadata in FDSN StationXML version 1.0 and IRIS Text format |
 | ph5ws-event      | http://service.iris.edu/ph5ws/event/1        | Return controlled source event metadata in QuakeML version 1.2 and IRIS ShotText format |
 
-For accessing station and event metadata, the PH5 Station and PH5 Event Web Services are provided. The PH5 Station Web Service offers station metadata formatted as FDSN StationXML or in a pipe-delimited text format. Similarly, the PH5 Event Web Service offers event metadata in both QuakeML and in a new pipe delimited IRIS ShotText format. 
+For accessing station and event metadata, the PH5 Station and PH5 Event Web Services are provided. The PH5 Station Web Service offers station metadata formatted as FDSN StationXML or in a text format. Similarly, the PH5 Event Web Service offers event metadata in both QuakeML and in a text format. 
 
 The PH5 Dataselect Web Service can stream waveform data in both miniSEED or as a compressed-zip of SAC formatted files. Users who require data in SEG-Y format will need to use a legacy PH5 Web Form, which will remain active for this purpose. 
 
