@@ -2,7 +2,6 @@
 * [PH5 Overview](https://github.com/PIC-IRIS/PH5/wiki)
 ### Installation
 * [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions)
-* [PH5 Requirements](https://github.com/PIC-IRIS/PH5/wiki/PH5-Requirements)
 ### Using PH5
 * [PH5 Web Services](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services)
 ### PH5 Structure
