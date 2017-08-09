@@ -19,7 +19,7 @@ The PH5 Web Services are designed to work with the majority of existing FDSN web
 [ObsPy](https://github.com/obspy/obspy/wiki) is an open-source project dedicated to provide a Python framework for processing seismological data. Below are some examples of how ObsPy can be used to make requests to the PH5 Dataselect, Station, and Event Web Services.
 
 ### PH5 Dataselect Web Service Request with ObsPy
-```
+```python
 from obspy.clients import fdsn
 from obspy import UTCDateTime
 
@@ -36,7 +36,7 @@ stream = c.get_waveforms('YW', '100?,50?', '--,01', 'DPZ,HHZ',
 ```
 
 ### PH5 Station Web Service Request with ObsPy
-```
+```python
 from obspy.clients import fdsn
 from obspy import UTCDateTime
 
@@ -54,7 +54,7 @@ inventory = c.get_stations(network='YW', station='100?,50?',
 ```
 
 ### PH5 Event Web Service Request with ObsPy
-```
+```python
 from obspy.clients import fdsn
 from obspy import UTCDateTime
 
