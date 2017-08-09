@@ -62,8 +62,9 @@ for trace in stream:
 
 # Order the traces by distance from the source 
 stream.traces.sort(key=lambda x: x.stats.distance)
+# Plot the traces
 stream.plot(type='section',
             size=(800, 1024))
 ```
-
+This cod
 
