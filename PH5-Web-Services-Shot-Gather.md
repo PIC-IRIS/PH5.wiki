@@ -59,6 +59,7 @@ for trace in stream:
                                             events[0].origins[0].longitude, 
                                             channel.latitude, 
                                             channel.longitude)[0]
+
 # Order the traces by distance from the source 
 stream.traces.sort(key=lambda x: x.stats.distance)
 stream.plot(type='section',
