@@ -68,4 +68,4 @@ stream.plot(type='section',
 ```
 This will produce the following plot:
 
-
+![Shot Gather for Event 5011](https://user-images.githubusercontent.com/20054276/29145475-2cfd18cc-7d12-11e7-9325-0d5916103c36.png)
