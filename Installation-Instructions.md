@@ -26,12 +26,11 @@ Below are instructions for installing PH5 with Anaconda. PH5 has several [system
 * Install the PH5 python package by running `python setup.py install` in the cloned PH5 project root directory.
 
 ### Special Obspy Instructions
-Currently PH5 uses a development branch of obspy that will not be official until obspy 1.10.
-In order to install this special branch you must do the following:
+You will need to grab the latest master branch of obspy as it has needed code that is in future obspy release 1.10 In order to install this special branch you must do the following:
 * Open a terminal
 * Run `source activate ph5` if you haven't already done so
 * Run `conda uninstall obspy` to make sure any previous version of obspy is removed
-* Run `git clone https://github.com/obspy/obspy.git -b RESPtoInventoryResponse`
+* Run `git clone https://github.com/obspy/obspy.git`
 * Run `python setup.py install` inside the obspy root directory to install new version of obspy
 
 
