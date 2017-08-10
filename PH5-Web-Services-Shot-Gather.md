@@ -9,7 +9,7 @@ from obspy.geodetics.base import gps2dist_azimuth
 
 # Use ph5ws-station to retrieve ZI (15-017) station metadata
 STATION = 'http://service.iris.edu/ph5ws/station/1'
-c = fdsn.client.Client('http://service.iris.edu',
+c = fdsn.client.Client(
                        service_mappings={
                            'station': STATION
                        },
@@ -23,7 +23,7 @@ inventory = c.get_stations(network='ZI', station='*',
 
 # Use ph5ws-event to retrieve ZI (15-017) event metadata
 EVENT = 'http://service.iris.edu/ph5ws/event/1'
-c = fdsn.client.Client('http://service.iris.edu',
+c = fdsn.client.Client(
                        service_mappings={
                            'event': EVENT
                        },
@@ -35,7 +35,7 @@ events = c.get_events(catalog='ZI',
 
 # Use ph5ws-dataselect to retrieve ZI (15-017) waveform data
 DATASELECT = 'http://service.iris.edu/ph5ws/dataselect/1'
-c = fdsn.client.Client('http://service.iris.edu',
+c = fdsn.client.Client(
                service_mappings={
                    'dataselect': DATASELECT
                },
