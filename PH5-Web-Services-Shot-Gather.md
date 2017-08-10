@@ -4,6 +4,7 @@ For active (controlled) source experiments, users may wish to request data from 
 ```python
 from obspy.clients import fdsn
 from obspy import UTCDateTime
+from obspy.core.util import AttribDict
 from obspy.geodetics.base import gps2dist_azimuth
 
 
