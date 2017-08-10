@@ -57,6 +57,9 @@ for trace in stream:
             if trace.stats.station == station.code and \
                trace.stats.location == channel.location_code and \
                trace.stats.channel == channel.code:
+                trace.stats.coordinates = AttribDict(
+                                            {'latitude': channel.latitude, 
+                                             'longitude': channel.longitude})
                 trace.stats.distance = gps2dist_azimuth(
                                             events[0].origins[0].latitude, 
                                             events[0].origins[0].longitude, 
@@ -67,6 +70,9 @@ for trace in stream:
 stream.traces.sort(key=lambda x: x.stats.distance)
 # Plot the traces
 stream.plot(type='section',
+            ev_coord=(events[0].origins[0].latitude, 
+                      events[0].origins[0].longitude),
+            dist_degree=True,
             size=(800, 1024))
 ```
 Running this code produces the following plot:
