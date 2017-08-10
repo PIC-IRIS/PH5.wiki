@@ -1,4 +1,4 @@
-For active (controlled) source experiments, users may wish to request data from [PH5 Web Services](https://service.iris.edu/ph5ws/) as a Common Shot Order Gather. Below is an example of one way that this can be achieved using the web services and [ObsPy](https://github.com/obspy/obspy/wiki).
+For active (controlled) source experiments, users may wish to request data from [PH5 Web Services](https://service.iris.edu/ph5ws/) as a Common Shot Order Gather. Below is an example of one way that this can be accomplished using the web services and [ObsPy](https://github.com/obspy/obspy/wiki).
 
 ## Common Shot Order Gather Example
 ```python
