@@ -41,6 +41,9 @@ c = fdsn.client.Client('http://service.iris.edu',
                },
                debug=True
               )
+# Request the first 60 seconds of data immediately following 
+# the shot. The "by shot" dataselect request type option 
+# can be used as an alternative to manual windowing.
 stream = c.get_waveforms(network='ZI', station='*', 
                         location='--', channel='DPZ',
                         starttime=events[0].origins[0].time,
