@@ -6,4 +6,4 @@
 | ph5toms | Extract MSEED or SAC from a family of ph5 files.|
 | ph5tostationxml | Extract station meta-data in stationXML or kml formats.
 | ph5toexml | Extract event meta-data in Quakeml or EML.|
-| meta-data-gen | Extract meta-data in JSON format.|
+| meta_data_gen | Extract meta-data in JSON format.|
