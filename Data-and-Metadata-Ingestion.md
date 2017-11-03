@@ -15,4 +15,5 @@
 | sort_kef_gen | Create a cross reference KEF file between loaded time series data and station meta-data.      |
 | initialize_ph5 | Create an empty ph5 family of files.      |
 | recreate_external_references | Recreate external references in master ph5 file to time series data in external (mini) ph5 files from index of loaded data contained in master file.      |
+| resp_load | Creates a CSV template for and loads RESP files into PH5      |
 
