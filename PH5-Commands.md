@@ -1,5 +1,3 @@
-# PH5 Commands
-
 This page contains a complete list of PH5 commands.
 
 Commands are executed by typing the name of a command & command options in the terminal. For example, to run `ph5tostationxml` a user would enter `ph5tostationxml -n master -p /path/to/ph5-experiment` on the command line. 
