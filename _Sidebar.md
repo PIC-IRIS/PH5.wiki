@@ -3,6 +3,7 @@
 ### Installation
 * [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions)
 ### Using PH5
+* [PH5 Commands](https://github.com/PIC-IRIS/PH5/wiki/PH5-Commands)
 * [PH5 Web Services](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services)
   * [Common Shot Gather Example](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services-Shot-Gather)
 ### PH5 Structure
@@ -13,7 +14,6 @@
   * [Sorts Group](https://github.com/PIC-IRIS/PH5/wiki/Sorts-Group)
   * [Reports Group](https://github.com/PIC-IRIS/PH5/wiki/Reports-Group)
 ### PH5 Commands
-* [PH5 Commands](https://github.com/PIC-IRIS/PH5/wiki/PH5-Commands)
 * [Data/Metadata Ingestion](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-Ingestion)
 * [Data/Metadata QC](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-QC)
 * [Editing and Manipulation](https://github.com/PIC-IRIS/PH5/wiki/PH5-Editing-and-Manipulation)
