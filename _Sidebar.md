@@ -12,7 +12,7 @@
   * [Responses Group](https://github.com/PIC-IRIS/PH5/wiki/Responses-Group)
   * [Sorts Group](https://github.com/PIC-IRIS/PH5/wiki/Sorts-Group)
   * [Reports Group](https://github.com/PIC-IRIS/PH5/wiki/Reports-Group)
-### PH5 Command & Module Descriptions
+### PH5 Commands
 * [PH5 Commands](https://github.com/PIC-IRIS/PH5/wiki/PH5-Commands)
 * [Data/Metadata Ingestion](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-Ingestion)
 * [Data/Metadata QC](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-QC)
