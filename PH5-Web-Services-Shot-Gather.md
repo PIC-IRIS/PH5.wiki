@@ -22,7 +22,7 @@ inventory = c.get_stations(network='ZI', station='*',
                     starttime=UTCDateTime('2015-06-29T01:00:00.0'),
                     endtime=UTCDateTime('2015-06-29T09:00:00.0'))
 
-# Use ph5ws-event to retrieve ZI (15-017) event metadata
+# Use ph5ws-event to retrieve ZI (15-017) event 5013 metadata
 EVENT = 'http://service.iris.edu/ph5ws/event/1'
 c = fdsn.client.Client(
                        service_mappings={
@@ -31,8 +31,10 @@ c = fdsn.client.Client(
                        debug=True
                       )
 events = c.get_events(catalog='ZI',
-                    starttime=UTCDateTime('2015-06-29T01:00:00.0'),
-                    endtime=UTCDateTime('2015-06-29T09:00:00.0'))
+                      starttime=UTCDateTime('2015-06-29T01:00:00.0'),
+                      endtime=UTCDateTime('2015-06-29T09:00:00.0'),
+                      shotline='001',
+                      shotid='5013')
 
 # Use ph5ws-dataselect to retrieve ZI (15-017) waveform data
 DATASELECT = 'http://service.iris.edu/ph5ws/dataselect/1'
