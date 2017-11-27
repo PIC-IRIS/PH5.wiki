@@ -17,7 +17,7 @@ c = fdsn.client.Client(
                        debug=True
                       )
 inventory = c.get_stations(network='ZI', station='*', 
-                    location='--', channel='DPZ',
+                    location='--', channel='DPZ', arrayid='001',
                     level='response',
                     starttime=UTCDateTime('2015-06-29T01:00:00.0'),
                     endtime=UTCDateTime('2015-06-29T09:00:00.0'))
