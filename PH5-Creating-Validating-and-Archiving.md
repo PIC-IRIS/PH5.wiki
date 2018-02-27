@@ -9,7 +9,7 @@ Refer to the documentation below to learn how to create a PH5 experiment.
 
 # Validating a PH5 Experiment
 
-1.) Check your experiment for completeness using the PH5 validation command (ph5validate). PH5 validate is available in PH5 version v4.0.5 and later. Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
+1.) Check your experiment for completeness using the PH5 validation command (ph5_validate). PH5 validate is available in PH5 version v4.0.5 and later. Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
 
 2.) Run the ph5tostationxml, ph5event (if applicable), and ph5toms commands and manually confirm that outputted metadata and waveform data are accurate. Please run the ph5tostationxml command at the “response” level to view the maximum level of metadata details.
 
