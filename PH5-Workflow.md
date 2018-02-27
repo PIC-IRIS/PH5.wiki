@@ -1,6 +1,6 @@
 ## Creating a PH5 Experiment
 
-Refer to the documentation below to learn how to create a PH5 experiment for archiving at the [IRIS DMC](https://ds.iris.edu/ds/nodes/dmc/).
+Refer to the documentation below to learn how to create a PH5 experiment.
 
 | Document      | Description   | 
 | ------------- |-------------|
