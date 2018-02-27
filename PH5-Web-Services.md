@@ -1,4 +1,4 @@
-The [IRIS DMC](http://ds.iris.edu/ds/nodes/dmc/) in collaboration with the [IRIS PASSCAL Instrument Center](https://www.passcal.nmt.edu/) maintain three FDSN compliant PH5 web service interfaces. These services are designed to provide an interface for access to time series PH5 datasets, related station metadata, and active (controlled) source event information stored at the IRIS DMC in Seattle WA.
+The [IRIS DMC](http://ds.iris.edu/ds/nodes/dmc/) in collaboration with the [IRIS PASSCAL Instrument Center](https://www.passcal.nmt.edu/) maintain three FDSN compliant [PH5 web service interfaces](http://service.iris.edu/ph5ws/). These services are designed to provide an interface for access to time series PH5 datasets, related station metadata, and active (controlled) source event information stored at the IRIS DMC in Seattle WA.
 
 | Service        | Web Service Location                       | Description                                 |
 | -------------- | ------------------------------------------ | ------------------------------------------- |
