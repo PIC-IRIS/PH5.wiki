@@ -18,7 +18,7 @@ Below are instructions for installing PH5 with Anaconda. PH5 has several [system
 ### Installing PH5 from source
 * Open a terminal.
 * Install [Git](https://git-scm.com/downloads) if you do not have it
-* Clone the PH5 project from GitHub to your local machine by running `git clone https://github.com/PIC-IRIS/PH5.git` or downloading the zip file from the main github page .
+* Clone the PH5 project from GitHub to your local machine by running `git clone https://github.com/PIC-IRIS/PH5.git` or downloading the zip file for the [latest PH5 release](https://github.com/PIC-IRIS/PH5/releases/latest).
 * Add the conda-forge channel to your Anaconda configuration by running `conda config --add channels conda-forge`
 * Create a new Anaconda Virtual Environment for ph5 by running `conda create -q --name=ph5 python=2.7`
 * Install PH5 dependencies into the environment from the PH5 directory created by git by running `conda env update --name=ph5 -f=/path/to/ph5/environment.yml`
