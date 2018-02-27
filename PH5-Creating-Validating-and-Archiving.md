@@ -21,7 +21,7 @@ Refer to the following page for information about archiving a PASSCAL PH5 experi
 
 ### Steps for Archiving a Non-PASSCAL PH5 Experiment at the IRIS DMC
 
-1.) Validate your experiment by following [these steps](https://github.com/PIC-IRIS/PH5/wiki/PH5-Creating-Validating-Archiving/_edit#validating-a-ph5-experiment). Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
+1.) Validate your experiment by following [these steps](https://github.com/PIC-IRIS/PH5/wiki/PH5-Creating-Validating-and-Archiving#validating-a-ph5-experiment). Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
 
 2.) Contact the IRIS DMC Data Group at engine_room@iris.washington.edu to coordinate how you are going to send your data to the DMC. Large experiments (>100GB) are normally mailed to the DMC on a disk or uploaded using [BBCP](https://www.slac.stanford.edu/~abh/bbcp/). Smaller experiments may be uploaded using FTP.
 
