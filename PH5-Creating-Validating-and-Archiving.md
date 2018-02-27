@@ -15,11 +15,13 @@ Refer to the documentation below to learn how to create a PH5 experiment.
 
 # Archiving a PH5 Experiment
 
+Please refer to the instructions below for archiving PH5 experiments at the IRIS DMC.
+
 ### Steps for Archiving a PASSCAL PH5 Experiment
 
 Refer to the following page for information about archiving a PASSCAL PH5 experiment: https://www.passcal.nmt.edu/content/what-needed-archive-your-active-source-data-set
 
-### Steps for Archiving a Non-PASSCAL PH5 Experiment at the IRIS DMC
+### Steps for Archiving a Non-PASSCAL PH5 Experiment
 
 1.) Validate your experiment by following [these steps](https://github.com/PIC-IRIS/PH5/wiki/PH5-Creating-Validating-and-Archiving#validating-a-ph5-experiment). Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
 
