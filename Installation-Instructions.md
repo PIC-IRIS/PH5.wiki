@@ -29,8 +29,4 @@ Below are instructions for installing PH5 with Anaconda. PH5 has several [system
 
 Once installed, executing command line tools in PH5 couldn't be easier. To run a utility, enter the name of the utility's executable that you wish to run anywhere on the command line.
 
-Lists of command line utilities may be found at the links below:
-* [Data/Metadata Ingestion](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-Ingestion)
-* [Data/Metadata QC](https://github.com/PIC-IRIS/PH5/wiki/Data-and-Metadata-QC)
-* [Editing and Manipulation](https://github.com/PIC-IRIS/PH5/wiki/PH5-Editing-and-Manipulation)
-* [Data Extraction](https://github.com/PIC-IRIS/PH5/wiki/Data-Extraction)
+Please see the [PH5 Commands](https://github.com/PIC-IRIS/PH5/wiki/PH5-Commands) page for a complete list of commands.
