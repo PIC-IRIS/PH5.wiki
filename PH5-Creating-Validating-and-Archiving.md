@@ -1,6 +1,6 @@
 # Creating a PH5 Experiment
 
-Refer to the documentation below to learn how to create a PH5 experiment.
+Refer to the documentation below to learn how to create a PH5 experiment. If you have not yet installed PH5, you must first follow the [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions).
 
 | Document      | Description   | 
 | ------------- |-------------|
