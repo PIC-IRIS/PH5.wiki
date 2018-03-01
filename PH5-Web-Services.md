@@ -13,7 +13,7 @@ The PH5 Dataselect Web Service can stream waveform data in both miniSEED or as a
 For active source experiments, the PH5 Dataselect service also provides a new request type for requesting data in the order that shots (events) occurred.
 
 ## DMC data access tools
-The PH5 Web Services are designed to work with the majority of existing FDSN web service clients, such as [irisFetch.m](http://ds.iris.edu/ds/nodes/dmc/software/downloads/irisFetch.m/), [FetchData](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki), [FetchMetadata](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki) and [ObsPy](https://github.com/obspy/obspy/wiki).
+The PH5 Web Services are designed to work with the majority of existing FDSN web service clients, such as [FetchData](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki), [FetchMetadata](https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki) and [ObsPy](https://github.com/obspy/obspy/wiki).
 
 ## Requesting data with ObsPy
 [ObsPy](https://github.com/obspy/obspy/wiki) is an open-source project dedicated to provide a Python framework for processing seismological data. 
