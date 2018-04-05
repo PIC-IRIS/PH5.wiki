@@ -81,4 +81,3 @@ stream.plot(type='section',
 Running this code produces the following plot:
 
 <img src="https://ds.iris.edu/files/ph5-wiki/github_wiki_imgs/ph5_shotgather_example.png" alt="Shot Gather for Event 5011" width="700px" height="450px">
-![Shot Gather for Event 5011](http://ds.iris.edu/files/ph5-wiki/github_wiki_imgs/ph5_shotgather_example.png)
