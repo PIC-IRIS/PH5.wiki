@@ -80,4 +80,4 @@ stream.plot(type='section',
 ```
 Running this code produces the following plot:
 
-![Shot Gather for Event 5011](https://user-images.githubusercontent.com/20054276/29148545-fe83647c-7d22-11e7-8bc3-1126bdb4b4ba.png)
+![Shot Gather for Event 5011](http://ds.iris.edu/files/ph5-wiki/github_wiki_imgs/ph5_shotgather_example.png)
