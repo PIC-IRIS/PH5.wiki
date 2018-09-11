@@ -63,6 +63,8 @@ Commands are executed by typing the name of a command & command options in the t
 | keftokml   | A command line utility to view station and event geometries in google earth using array and event KEF files. Produces KML files. | 
 | meta_data_gen   | A command line utility to view meta-data from a family of ph5 files in JSON format. Provides options for selecting experiment, station, event, or loaded data info. | 
 | ph5tokef  | A command line utility to dump select tables from a family of ph5 files to a KEF file. Can also be used to edit table data. | 
+| keftocsv  | A command line utility used to convert a KEF file to CSV. | 
+| csvtokef  | A command line utility used to convert a CSV file to KEF. | 
 | ph5_total  | Report size of each member in a family of ph5 files. |
 | ph5_validate | Runs set of QC checks on the PH5 archive. |
 | ph5view   | A program to view data in receiver or shot order from a family of ph5 files. Can produce SEG-Y as output. BETA| 
