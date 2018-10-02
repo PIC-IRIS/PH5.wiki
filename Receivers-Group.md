@@ -1,6 +1,6 @@
 ### Receivers Group ###
 
-The receivers group holds the trace data, metadata related to the trace data and links to the mini.ph5 files containing the data.
+The receivers group holds trace data, metadata related to trace data, and links to the miniPH5_#####.ph5 files containing timeseries data.
 
 * Receivers_g
     * Index_t [this table keeps track of references to external data]
