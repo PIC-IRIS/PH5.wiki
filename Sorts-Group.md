@@ -1,6 +1,6 @@
 ### Sorts Group ###
 
-The sorts group is the heart of PH5. It contains the experiment and event geometry as well as all the metadata needed to tie everything together
+The sorts group is the heart of PH5. It contains the experiment and event geometry as well as all the metadata needed to tie everything together.
 
 
 * Sorts_g
