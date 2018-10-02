@@ -1,6 +1,6 @@
 ### Responses Group ###
 
-The responses group contains information about instrument response including both Data logger and sensor
+The responses group contains information about instrument response including both data logger and sensor
 
 * Responses_g [The responses contains response information for the sensor data logger combinations.]
     * Response_a_xxxxx [The response array is a textural array holding response information in RESP format.]
