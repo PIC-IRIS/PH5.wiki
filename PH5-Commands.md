@@ -35,6 +35,7 @@ Commands are executed by typing the name of a command & command options in the t
 | pforma    | Load raw data files into a family of ph5 files. Works with texan raw, rt-130 raw, and fairfield SEG-D files. Runs conversions in parallel to process largish data sets. To process a small data set use the command line programs | 
 | ph5_merge_helper | A utility program to aid merging multiple families of ph5 files possibly from multiple deployment and processing sites.     |
 | recreate_external_references | Recreate external references in master ph5 file to time series data in external (mini) ph5 files from index of loaded data contained in master file.      |
+| reporttoph5 | Load a document (.pdf, .docx, .png, etc.) into the PH5 Report_g |
 | resp_load | Creates a CSV template for and loads RESP files into PH5      |
 | seg2toph5 | A command line program to load SEG-2 files from Geometrics StrataVisors into a family of ph5 files.     |
 | segdtoph5 | A command line program to load Fairfield nodal SEG-D files from 1-C and 3-C nodes into a family of ph5 files.|
