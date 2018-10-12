@@ -1,6 +1,6 @@
 # Creating a PH5 Experiment
 
-Refer to the documentation below to learn how to create a PH5 experiment. If you have not yet installed PH5, you must first follow the [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions).
+Refer to the documentation below to learn how to create a PH5 experiment. If you have not yet installed PH5, you must first follow the [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions). Always update to the [latest release of PH5](https://github.com/PIC-IRIS/PH5/releases/tag/v4.1.2) if you have an older version installed.
 
 | Document      | Description   | 
 | ------------- |-------------|
@@ -9,9 +9,23 @@ Refer to the documentation below to learn how to create a PH5 experiment. If you
 
 # Validating a PH5 Experiment
 
-1.) Check your experiment for completeness using the PH5 validation command (ph5_validate). PH5 validate is available in PH5 version v4.0.5 and later. Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
+Please validate your PH5 experiment before submitting it the IRIS DMC for achiving. Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
 
-2.) Run the ph5tostationxml, ph5event (if applicable), and ph5toms commands and manually confirm that outputted metadata and waveform data are accurate. Please run the ph5tostationxml command at the “response” level to view the maximum level of metadata details.
+1.) Check your experiment for completeness using the PH5 validation command (`ph5_validate`):
+
+* **ph5_validate** - Runs a suite of tests to check for metadata accuracy and completeness. PH5 validate is available in PH5 version v4.0.5 and later. Always update to the [latest release of PH5](https://github.com/PIC-IRIS/PH5/releases/tag/v4.1.2).
+  * Example: `ph5_validate -p <path/to/ph5/dataset/directory/> -n master.ph5 --level info`
+
+2.) Run the the following extraction commands and confirm that outputted metadata and waveform data are accurate:
+
+* **ph5tostationxml** - extracts station metadata from PH5
+  * Example: `ph5tostationxml -p <path/to/ph5/dataset/directory/> -n master.ph5 --level response`
+
+  * Please run the ph5tostationxml command at the “response” level to ensure that both sensor and digitizer responses are able to be extracted.
+* **ph5toms** - extracts timeseries data from PH5
+  * Example: `ph5toms -p <path/to/ph5/dataset/directory/> -n master.ph5 --starttime <YYYY-mm-ddTHH:MM:SS.ss> --stoptime <YYYY-mm-ddTHH:MM:SS.ss>`
+* **ph5toexml (if applicable)** - extracts event (shot) metadata from PH5
+  * Example: `ph5toexml -p <path/to/ph5/dataset/directory/> -n master.ph5`
 
 # Archiving a PH5 Experiment
 
