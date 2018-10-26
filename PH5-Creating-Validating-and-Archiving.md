@@ -29,17 +29,68 @@ Please validate your PH5 experiment before submitting it the IRIS DMC for achivi
 
 # Archiving a PH5 Experiment
 
-Please refer to the instructions below for archiving PH5 experiments at the IRIS DMC.
+Please refer to the instructions below for archiving PH5 experiments at the IRIS DMC. Before archiving, please review PASSCAL's guidelines for [archiving active source datasets](https://www.passcal.nmt.edu/content/what-needed-archive-your-active-source-data-set).
 
-### Steps for Archiving a PASSCAL PH5 Experiment
-
-Refer to the following page for information about archiving a PASSCAL PH5 experiment: https://www.passcal.nmt.edu/content/what-needed-archive-your-active-source-data-set
-
-### Steps for Archiving a Non-PASSCAL PH5 Experiment
+### Archiving a new PH5 Experiment at the IRIS DMC
 
 1.) Validate your experiment by following [these steps](https://github.com/PIC-IRIS/PH5/wiki/PH5-Creating-Validating-and-Archiving#validating-a-ph5-experiment). Failure to submit a complete PH5 experiment will delay the archiving of your experiment.
 
 2.) Contact the IRIS DMC Data Group at engine_room@iris.washington.edu to coordinate how you are going to send your data to the DMC. Large experiments (>100GB) are normally mailed to the DMC on a disk or uploaded using [BBCP](https://www.slac.stanford.edu/~abh/bbcp/). Smaller experiments may be uploaded using FTP.
 
 3.) Once your experiment arrives at the DMC it will be further tested for compatibility with the PH5 Web Services. If your experiment required additional changes by DMC staff, then you may be asked to verify the accuracy of any required changes. Once your experiment is deemed archive ready, it will be made available through the [PH5 Web Services](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services).
+
+### Archiving Data Service Runs
+
+Data sometimes needs to be collected from the field incrementally due to the limited storage capacity of nodal instruments. This process is often referred to as a service run.
+
+For each service run, users may send the IRIS DMC an updated master.ph5 file that includes any metadata changes, as well as, the new time-series data (miniPH5_#####.ph5 files) that are associated with the coverage of the updated metadata. Please coordinate this by contacting the IRIS DMC Data Group at engine_room@iris.washington.edu.
+
+The process for updating metadata and adding new timeseries data to an existing experiment is outlined below:
+
+#### Updating metadata to include new data from a service run:
+
+> _Below is the process for updating the array table since it is most likely to change during a service run. Please note that the `Experiment_t` table may also need to updated using this procedure if the network start and end times also need to be adjusted._
+
+1.) Dump the arrays table to a KEF file
+
+  `ph5tokef -p <ph5-directory-path> -n master.ph5 —all_arrays > all_arrays.kef`
+
+
+2.) Make any edits to the network and/or station metadata.
+
+Users may choose to edit the KEF file directory or convert is to a CSV and make edits in Microsoft Excel or 
+another spreadsheet editor (recommended).
+
+To convert KEF file to CSV for editing use:
+
+`keftocsv -f all_arrays.kef -o all_arrays.csv`
+
+To updated metadata in the CSV file back to to a KEF file use:
+
+`csvtokef -f all_arrays.csv -o all_arrays_new.kef`
+
+3.) Use the `nuke_table` (alias to `delete_table`) command to remove the old metadata.
+```
+nuke_table -p <ph5-directory-path> -n master.ph5 -A 1 // deletes array 1 metadata from PH5
+nuke_table -p <ph5-directory-path> -n master.ph5 -A 2 // deletes array 2 metadata from PH5
+…etc for all arrays
+```
+
+4.) Load the updated metadata into the master.ph5 file
+
+`keftoph5 -p <ph5-directory-path> -n master.ph5 -k all_arrays_new.kef`
+
+#### Adding timeseries data from a service run:
+
+New timeseries data for service runs should be added to an existing master.ph5 file using the following processes.
+
+<u>Loading Fairfield SEG-D files</u>
+
+`segdtoph5 -f <file_list> -n master.ph5 -U <UTM_zone>`
+
+The -U flag specifies which UTM zone the data were collected in so that the converted latitude/longitude will be correct. For UTM zone, you just need the number (no N or S). The <file_list> should contain the complete absolute path to the .rg16 files created after you run unsimpleton (page 5 of the [PH5 Long Documentation](https://www.passcal.nmt.edu/webfm_send/2936)).
+
+The `segdtoph5` command loads the raw waveform data into miniPH5_*****.ph5 files and creates references in the master.ph5 that associate the metadata to the timeseries waveform data.
+
+
 
