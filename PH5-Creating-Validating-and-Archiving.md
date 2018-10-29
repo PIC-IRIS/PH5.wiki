@@ -58,7 +58,7 @@ The process for updating metadata and adding new timeseries data to an existing 
 
 2.) Make any edits to the network and/or station metadata.
 
-Station start and end times often need to be adjusted to include the addition of new data that was collected during the latest service run. Additionally, new epochs may have to be created if other instrument info was changed, such as station latitude/longitudes. The bottom line is that the metadata should reflect in full detail how the instruments were deployed in the field.
+Station start and end times often need to be adjusted to include the addition of new timeseries data that was collected during the latest service run. Additionally, new epochs may have to be created if other instrument info was changed, such as station latitude/longitudes. The bottom line is that the metadata should reflect in full detail how the instruments were deployed in the field.
 
 Users may choose to edit the KEF file directory or convert is to a CSV and make edits in Microsoft Excel or 
 another spreadsheet editor (recommended).
