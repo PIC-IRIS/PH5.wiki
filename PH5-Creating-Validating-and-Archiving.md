@@ -98,5 +98,5 @@ nuke_table -p <ph5-directory-path> -n master.ph5 -A 2 // deletes array 2 metadat
 
 `keftoph5 -p <ph5-directory-path> -n master.ph5 -k all_arrays_new.kef`
 
-
+5.) After updating the array tables/metadata, the event metadata may also be updated using `keftoph5`. Also if additional sources or instruments are added, the offset table needs to be replaced by re-running `geo_kef_gen`.
 
