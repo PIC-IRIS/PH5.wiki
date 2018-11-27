@@ -47,6 +47,22 @@ For each service run, users may send the IRIS DMC an updated master.ph5 file tha
 
 The process for updating metadata and adding new timeseries data to an existing experiment is outlined below:
 
+#### Adding timeseries data from a service run:
+
+New timeseries data for service runs should be added to an existing master.ph5 file using the following processes.
+
+<u>Loading Fairfield SEG-D files</u>
+
+`segdtoph5 -f <file_list> -n master.ph5 -U <UTM_zone> -M <num_mini> -S <first_mini>`
+
+`-U <UTM_zone>` flag: Specifies which UTM zone the data were collected in so that the converted latitude/longitude will be correct. For UTM zone, you just need the number (no N or S). The <file_list> should contain the complete absolute path to the .rg16 files created after you run unsimpleton (page 5 of the [PH5 Long Documentation](https://www.passcal.nmt.edu/webfm_send/2936)).
+
+`-M <num_mini>` flag: The -M flag will create the specified number of miniPH5_#####.ph5 files. If each additional raw data file is greater than 2Gb, specify the -M flag to equal the number of raw data files. Otherwise, specify the -M flag to equal 1/2 the data volume to be loaded, in integer GB.
+
+`-S <first_mini>` flag: The -S flag specifies the index of the first miniPH5_#####.ph5 file. Set the -S flag to one greater than the last miniPH5_#####.ph5 file that is already in your archive. For example, if the last miniPH5_#####.ph5 file in your archive before adding new data is named miniPH5_00036.ph5, use '-S 37' in your segdtoph5 command.
+
+The `segdtoph5` command loads the raw waveform data into miniPH5_*****.ph5 files and creates references in the master.ph5 that associate the metadata to the timeseries waveform data.
+
 #### Updating metadata to include new data from a service run:
 
 > _Below is the process for updating the array table since it is most likely to change during a service run. Please note that the `Experiment_t` table may also need to updated using this procedure if the network start and end times also need to be adjusted._
@@ -81,18 +97,6 @@ nuke_table -p <ph5-directory-path> -n master.ph5 -A 2 // deletes array 2 metadat
 4.) Load the updated metadata into the master.ph5 file
 
 `keftoph5 -p <ph5-directory-path> -n master.ph5 -k all_arrays_new.kef`
-
-#### Adding timeseries data from a service run:
-
-New timeseries data for service runs should be added to an existing master.ph5 file using the following processes.
-
-<u>Loading Fairfield SEG-D files</u>
-
-`segdtoph5 -f <file_list> -n master.ph5 -U <UTM_zone>`
-
-The -U flag specifies which UTM zone the data were collected in so that the converted latitude/longitude will be correct. For UTM zone, you just need the number (no N or S). The <file_list> should contain the complete absolute path to the .rg16 files created after you run unsimpleton (page 5 of the [PH5 Long Documentation](https://www.passcal.nmt.edu/webfm_send/2936)).
-
-The `segdtoph5` command loads the raw waveform data into miniPH5_*****.ph5 files and creates references in the master.ph5 that associate the metadata to the timeseries waveform data.
 
 
 
