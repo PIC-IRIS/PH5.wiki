@@ -134,6 +134,88 @@ Using the obspytoph5 package in your own software allows you to load obspy strea
 In this example our data is just a text file of random data with one sample per line.
 [Example data](https://gist.github.com/derick-hess/3ef9073b12815f0e6f354d8d90136a40)
 
+```Python
+from ph5.utilities import obspytoph5
+from ph5.core import experiment
+import numpy as np
+from obspy.core import Trace, UTCDateTime
+
+
+# first let's read our data file into a numpy array
+data = list()
+fh = open('data.txt')
+for line in fh:
+    data.append(int(line.strip('\r\n')))
+fh.close()
+data = np.array(data, dtype='int32')
+
+# now create an obspy trace
+# we could load the stationxml and get the metadata from there
+# but thats a different tutorial
+# for now let's do it by hand
+trace = Trace()
+trace.stats.network = 'XX'
+trace.stats.station = '12345'
+trace.stats.location = '01'
+trace.stats.channel = 'DPZ'
+trace.stats.starttime = UTCDateTime('2019-03-14T05:00:00.000000Z')
+trace.stats.sampling_rate = 250.0
+trace.data = data
+
+# now we have our data let's set up PH5
+# open ph5 for editing
+path = '.'
+ph5_object = experiment.ExperimentGroup(
+    nickname='master.ph5',
+    currentpath=path)
+ph5_object.ph5open(True)
+ph5_object.initgroup()
+
+# lets create an obspytoph5 instance
+# we want a single mini file and start at mini file 1
+obs = obspytoph5.ObspytoPH5(
+    ph5_object,
+    path,
+    num_mini=1,
+    first_mini=1)
+# turn on verbose logging so we can see more info
+obs.verbose = True
+# we give it a our trace and should get a message
+# back saying done as well as an index table to be loaded
+message, index_t = obs.toph5((trace, 'Trace'))
+
+# now load are index table
+for entry in index_t:
+    ph5_object.ph5_g_receivers.populateIndex_t(entry)
+
+# the last thing we need ot do ater loading
+# all our data is to update external refeerences
+# this takes all the mini files and adds their
+# references to the master so we can find the data
+obs.update_external_references(index_t)
+
+# be nice and close the file
+ph5_object.ph5close()
+```
+
+The last thing we need to do to make this PH5 work is to generate the overall experiment metadata. 
+This can be done using the command `experiment_t_gen`
+The only required information to fill out here is Net code and experiment_id.
+Future versions of metadatatoph5 and obspytoph5 will use the network information in the stationxml.
+The network code is a seed network code and the experiment_id is an IRIS assembled data set id in the form dd-dddd
+where the first 2 digits are the year and the last 4 digits are the experiment number for the year.
+Save this file then load it into PH5 with the following command: `keftoph5 -n master.ph5 -k <file_name_here>`
+
+You should bow have a PH5 archive containing your data. Let's output the data as miniSEED to check
+`ph5toms -n master.ph5 -o miniseed/`
+```
+ls miniseed/
+XX.12345.01.DPZ.2019-03-14T050000.000000.ms
+```
+
+
+
+
 
 
 
