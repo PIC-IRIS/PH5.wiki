@@ -197,6 +197,14 @@ obs.update_external_references(index_t)
 # be nice and close the file
 ph5_object.ph5close()
 ```
+Running this code we should see an output similar to:
+```
+python custom_data_example.py
+[2019-03-14 19:30:21,790] - ph5.utilities.obspytoph5 - INFO: Processing 1 traces in stream for XX.12345.01.DPZ | 2019-03-14T05:00:00.000000Z - 2019-03-14T05:00:00.996000Z | 250.0 Hz, 250 samples
+[2019-03-14 19:30:21,790] - ph5.utilities.obspytoph5 - INFO: Processing trace DPZ in 12345
+[2019-03-14 19:30:21,822] - ph5.utilities.obspytoph5 - INFO: Finished processing XX.12345.01.DPZ | 2019-03-14T05:00:00.000000Z - 2019-03-14T05:00:00.996000Z | 250.0 Hz, 250 samples
+[2019-03-14 19:30:21,836] - ph5.utilities.obspytoph5 - INFO: updating external references
+```
 
 The last thing we need to do to make this PH5 work is to generate the overall experiment metadata. 
 This can be done using the command `experiment_t_gen`
