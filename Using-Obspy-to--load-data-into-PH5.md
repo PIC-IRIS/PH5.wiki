@@ -14,11 +14,76 @@ Once you have a valid stationXML file describing the data you would like to load
 
 As an example we will load a simple stationxml file describing a single station and channel in to PH5. This PH5 loaded with metadata will be used later in the tutorial to load custom waveform data described by this stationxml.
 
+
+[example.xml](https://gist.github.com/derick-hess/26caad54dc73ed6c5cbf7c754972c651)
+
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.0">
+  <Source/>
+  <Module>Nexus.2018.142.beta</Module>
+  <ModuleURI>www.passcal.nmt.edu</ModuleURI>
+  <Created>2019-03-14T17:17:10.202178Z</Created>
+  <Network code="XX" endDate="2019-03-14T23:59:00.000000Z" startDate="2019-03-14T00:00:00.000000Z">
+    <Station code="12345" endDate="2019-03-14T23:59:00.000000Z" startDate="2019-03-14T00:00:00.000000Z">
+      <Latitude unit="DEGREES">0.0</Latitude>
+      <Longitude unit="DEGREES">0.0</Longitude>
+      <Elevation unit="METERS">0.0</Elevation>
+      <Site>
+        <Name></Name>
+      </Site>
+      <CreationDate>2019-03-14T17:17:48.633005Z</CreationDate>
+      <Channel code="DPZ" endDate="2019-03-14T05:01:00.000000Z" locationCode="01" startDate="2019-03-14T05:00:00.000000Z">
+        <Comment>
+          <Value></Value>
+        </Comment>
+        <Latitude unit="DEGREES">34.054673</Latitude>
+        <Longitude unit="DEGREES">-106.906169</Longitude>
+        <Elevation unit="METERS">1400.0</Elevation>
+        <Depth unit="METERS">0.0</Depth>
+        <Azimuth unit="DEGREES">0.0</Azimuth>
+        <Dip unit="DEGREES">90.0</Dip>
+        <SampleRate>250.0</SampleRate>
+        <Sensor>
+          <Description></Description>
+        </Sensor>
+        <DataLogger>
+          <SerialNumber>11111</SerialNumber>
+        </DataLogger>
+      </Channel>
+    </Station>
+  </Network>
+</FDSNStationXML>
+```
+
+With this file saved to disk we load it with the following command:
+`metadatatoph5 -n master.ph5 -f example.xml`
+
+We should get an output like this:
+```
+ metadatatoph5 -n master.ph5 -f example.xml
+[2019-03-14 17:24:57,730] - ph5.utilities.metadatatoph5 - WARNING: ./master.ph5 not found. Creating...
+[2019-03-14 17:24:57,766] - ph5.utilities.initialize_ph5 - INFO: Creating temporary receiver_t.tmp kef file using default values.
+[2019-03-14 17:24:57,770] - ph5.utilities.initialize_ph5 - INFO: Loading Experiment_g/Receivers_g/Receiver_t using receiver_t.tmp.
+[2019-03-14 17:24:57,773] - ph5.utilities.metadatatoph5 - INFO: Removing temporary receiver_t.tmp kef file.
+[2019-03-14 17:24:57,779] - ph5.utilities.metadatatoph5 - INFO: Done... Created new PH5 file ./master.ph5.
+[2019-03-14 17:24:57,816] - ph5.utilities.metadatatoph5 - INFO: File example.xml is STATIONXML...
+[2019-03-14 17:24:57,816] - ph5.utilities.metadatatoph5 - INFO: *****************
+[2019-03-14 17:24:57,818] - ph5.utilities.metadatatoph5 - INFO: Found station 12345
+[2019-03-14 17:24:57,820] - ph5.utilities.metadatatoph5 - INFO: Found channel DPZ
+[2019-03-14 17:24:57,821] - ph5.utilities.metadatatoph5 - INFO: Loaded channel DPZ
+[2019-03-14 17:24:57,821] - ph5.utilities.metadatatoph5 - INFO: Loaded Station 12345
+[2019-03-14 17:24:57,822] - ph5.utilities.metadatatoph5 - INFO: ******************
+```
+
+
 #### For Developers
 _metadatatoph5 can also be used as a module in your own applications to load an obspy inventory object in to PH5. An example on how to do this will be provided here soon_
 
 ## Getting your data in to PH5:
-Using the obspytoph5 package in your own software allows you to load obspy streams into PH5, provided the metadata already exists in PH5. Below will show a simple example of creating an obspy stream with data from a text file and loading it in to PH5. 
+Using the obspytoph5 package in your own software allows you to load obspy streams into PH5, provided the metadata already exists in PH5. Below will show a simple example of creating an obspy stream with data from a text file and loading it in to PH5.
+In this example our data is just a text file of random data with one sample per line.
+[Example data](https://gist.github.com/derick-hess/3ef9073b12815f0e6f354d8d90136a40)
 
 
 
