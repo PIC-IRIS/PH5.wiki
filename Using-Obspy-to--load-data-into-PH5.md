@@ -8,7 +8,7 @@ The easiest way to ingest metadata in to PH5 for a custom data source is to use 
 
 A few things to note: PH5 works based on datalogger serial number, so in your stationxml a datalogger serial number will be required in order to load waveform data into PH5. Second, PH5 fundamentally works at the channel level. In your stationXML it is advisable to put lat, lon, and elevation for each channel. Metadatatoph5 though will use the station lat, lon and elevation for associated channels in the case channel locations are not present.
 
-PASSCAL provides a tool called [Nexus](https://www.passcal.nmt.edu/content/software-resources) that can be used to edit stationXML. Nexus is also capable of grabbing RESP files from the [IRIS Nominal Response Library](http://ds.iris.edu/NRL/) and calculating responses if your instrumentation is in the NRL.
+PASSCAL provides a tool called [Nexus](https://www.passcal.nmt.edu/content/software-resources) that can be used to create and edit stationXML. Nexus is also capable of grabbing RESP files from the [IRIS Nominal Response Library](http://ds.iris.edu/NRL/) and calculating responses if your instrumentation is in the NRL.
 
 Once you have a valid stationXML file describing the data you would like to load, it can be loaded using metadatatoph5 from the command line `metadatatoph5 -n master.ph5 -f <file-name>`. If you do not have a PH5 archive master.ph5 yet, this program will create one for you. 
 
