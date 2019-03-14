@@ -76,6 +76,55 @@ We should get an output like this:
 [2019-03-14 17:24:57,822] - ph5.utilities.metadatatoph5 - INFO: ******************
 ```
 
+Our station and channel metadata is now loaded. To verify we can run: `tabletokef -n master.ph5 -A 1`
+Giving us an output similar to:
+```
+tabletokef -n master.ph5 -A 1
+#
+#       Thu Mar 14 17:27:20 2019        ph5 version: 4.1.2
+#
+#   Table row 1
+/Experiment_g/Sorts_g/Array_t_001
+        id_s=12345
+        location/X/value_d=-106.906169
+        location/X/units_s=degrees
+        location/Y/value_d=34.054673
+        location/Y/units_s=degrees
+        location/Z/value_d=1400.0
+        location/Z/units_s=m
+        location/coordinate_system_s=
+        location/projection_s=
+        location/ellipsoid_s=
+        location/description_s=
+        deploy_time/ascii_s=2019-03-14T05:00:00
+        deploy_time/epoch_l=1552539600
+        deploy_time/micro_seconds_i=0
+        deploy_time/type_s=BOTH
+        pickup_time/ascii_s=2019-03-14T05:01:00
+        pickup_time/epoch_l=1552539660
+        pickup_time/micro_seconds_i=0
+        pickup_time/type_s=BOTH
+        das/serial_number_s=11111
+        das/model_s=None
+        das/manufacturer_s=None
+        das/notes_s=None
+        sensor/serial_number_s=None
+        sensor/model_s=None
+        sensor/manufacturer_s=None
+        sensor/notes_s=None
+        description_s=
+        seed_band_code_s=D
+        sample_rate_i=250
+        sample_rate_multiplier_i=1
+        seed_instrument_code_s=P
+        seed_orientation_code_s=Z
+        seed_location_code_s=01
+        seed_station_name_s=12345
+        channel_number_i=3
+        receiver_table_n_i=0
+        response_table_n_i=0
+```
+
 
 #### For Developers
 _metadatatoph5 can also be used as a module in your own applications to load an obspy inventory object in to PH5. An example on how to do this will be provided here soon_
@@ -84,6 +133,7 @@ _metadatatoph5 can also be used as a module in your own applications to load an 
 Using the obspytoph5 package in your own software allows you to load obspy streams into PH5, provided the metadata already exists in PH5. Below will show a simple example of creating an obspy stream with data from a text file and loading it in to PH5.
 In this example our data is just a text file of random data with one sample per line.
 [Example data](https://gist.github.com/derick-hess/3ef9073b12815f0e6f354d8d90136a40)
+
 
 
 
