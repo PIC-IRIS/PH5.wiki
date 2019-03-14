@@ -213,7 +213,7 @@ The last thing we need to do to make this PH5 work is to generate the overall ex
 This can be done using the command `experiment_t_gen`
 The only required information to fill out here is Net code and experiment_id.
 Future versions of metadatatoph5 and obspytoph5 will use the network information in the stationxml.
-The network code is a seed network code and the experiment_id is an IRIS assembled data set id in the form dd-dddd
+The network code is a SEED network code and the experiment_id is an IRIS assembled data set id in the form dd-dddd
 where the first 2 digits are the year and the last 4 digits are the experiment number for the year.
 Save this file then load it into PH5 with the following command: `keftoph5 -n master.ph5 -k <file_name_here>`
 
