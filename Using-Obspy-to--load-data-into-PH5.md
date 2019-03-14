@@ -206,6 +206,9 @@ python custom_data_example.py
 [2019-03-14 19:30:21,836] - ph5.utilities.obspytoph5 - INFO: updating external references
 ```
 
+We should now have two .ph5 files: master.ph5 and miniPH5_00001.ph5
+master.ph5 contains the bulk of our metadata, while miniPH5_00001.ph5 contains our waveform data.
+
 The last thing we need to do to make this PH5 work is to generate the overall experiment metadata. 
 This can be done using the command `experiment_t_gen`
 The only required information to fill out here is Net code and experiment_id.
