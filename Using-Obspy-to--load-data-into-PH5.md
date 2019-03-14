@@ -151,7 +151,7 @@ data = np.array(data, dtype='int32')
 
 # now create an obspy trace
 # we could load the stationxml and get the metadata from there
-# but thats a different tutorial
+# but that's a different tutorial
 # for now let's do it by hand
 trace = Trace()
 trace.stats.network = 'XX'
