@@ -206,8 +206,7 @@ python custom_data_example.py
 [2019-03-14 19:30:21,836] - ph5.utilities.obspytoph5 - INFO: updating external references
 ```
 
-We should now have two .ph5 files: master.ph5 and miniPH5_00001.ph5.
-Master.ph5 contains the bulk of our metadata, while miniPH5_00001.ph5 contains our waveform data.
+We should now have two .ph5 files: master.ph5 and miniPH5_00001.ph5. The file master.ph5 contains the bulk of our metadata, while miniPH5_00001.ph5 contains our waveform data.
 
 The last thing we need to do to make this PH5 work is to generate the overall experiment metadata. 
 This can be done using the command `experiment_t_gen`
@@ -217,7 +216,7 @@ The network code is a SEED network code and the experiment_id is an IRIS assembl
 where the first 2 digits are the year and the last 4 digits are the experiment number for the year.
 Save this file then load it into PH5 with the following command: `keftoph5 -n master.ph5 -k <file_name_here>`
 
-You should bow have a PH5 archive containing your data. Let's output the data as miniSEED to check
+You should now have a PH5 archive containing your data. Let's output the data as miniSEED to check
 `ph5toms -n master.ph5 -o miniseed/`
 ```
 ls miniseed/
