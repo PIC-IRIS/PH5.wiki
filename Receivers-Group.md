@@ -70,7 +70,7 @@ The receivers group holds trace data, metadata related to trace data, and links 
                 * epoch_l [int 64]
                 * micro_seconds_i [int 32]
                 * type_s [string 8]
-        * Data_a_xxxx [The data array holds binary time series data, usually in 32 bit floats or 32 bit ints.]
+        * Data_a_xxxx [The data array holds binary time series or textural data, usually in 32 bit floats or 32 bit ints]
         * Event_a_xxxx [The event array holds textural data about event windows programmed in the data logger.]
         * SOH_a_xxxx [The SOH array holds textural data about the data logger state of health.]
         * Log_a_xxxx [The log array holds textural log information.]
