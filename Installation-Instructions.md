@@ -23,7 +23,7 @@ Below are instructions for installing PH5 with Anaconda. PH5 has several [system
 * Create a new Anaconda Virtual Environment for ph5 by running `conda create -q --name=ph5 python=2.7`
 * Install PH5 dependencies into the environment from the PH5 directory created by git by running `conda env update --name=ph5 -f=/path/to/ph5/environment.yml`
 * Source the newly created ph5 environment by running `source activate ph5` (note: you must be using bash as your shell for this to work)
-* Install the PH5 python package by running `python setup.py install` in the cloned PH5 project root directory.
+* Install the PH5 python package by running `pip install -e .` in the cloned PH5 project root directory.
 
 ## Running PH5 Command Line Tools
 
