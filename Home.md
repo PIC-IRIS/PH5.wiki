@@ -22,9 +22,12 @@ The strengths of HDF5 make it an attractive model for an active source archival 
 
 View a listing of experiments currently archived as PH5:
 * [PH5 Web Services](http://service.iris.edu/ph5ws/station/1/query?format=text&level=network&nodata=404)
+* [IRIS MDA](http://ds.iris.edu/mda/?datacenter=IRISPH5)
 
 View and interactive map of PH5 experiments:
-* [IRIS GMAP (web services only)](http://ds.iris.edu/gmap/#network=*&planet=earth&datacenter=IRISPH5)
+* [IRIS GMAP](http://ds.iris.edu/gmap/#network=*&planet=earth&datacenter=IRISPH5)
+
+
 
 
 
