@@ -15,7 +15,7 @@ Commands are executed by typing the name of a command & command options in the t
 | fix_num_samples| Correct number of samples in time series array to work around a bug in certain data loggers.| 
 | index_offset_t | Index offset tables in master ph5 file to speed up searches.| 
 | kefedit | Edit, load, and extract kitchen exchange format (KEF) files to and from a family of ph5 files. BETA|
-| load_Das_t | A command line utility to load a batch of das table KEF files.| 
+| load_das_t | A command line utility to load a batch of das table KEF files.| 
 | nuke_table | Re-initialize a selected table in a family of ph5 files.| 
 | set_deploy_pickup_times | A command line utility to set deploy and pickup times based on loaded time series data.| 
 | set_n_i_response | A command line utility to reference the correct response information where multiple families of ph5 files have been merged.| 
