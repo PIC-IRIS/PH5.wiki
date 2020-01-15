@@ -8,7 +8,7 @@ Both `das_t`, and `array_x_t` have a `response_table_n_i`, which is an index, or
 As an `array_t` entry points to `das_t` entries, these should have the same response, but this is not the case.
 It seems that when adding data [waveforms] (except Fairfield nodes) the `das_t` is populated, and corresponding `response_t` entries containing only the bitweight and gain. (Not the full response as this isn't available, not even the sensor is known at this time). These `response_t` entries are an intermediary step and are referenced later.
 
-Later, after `array_t` are created, when responses are loaded with load_resp new full response entries are greated in this `response_t` and only referenced from `array_t`. These are what is used for outputs such as stationXML. 
+Later, after `array_t`'s are created, when responses are loaded with load_resp new full response entries are created in this `response_t` and only referenced from `array_t`. These are used for outputs such as stationXML. 
 
 
 ***
