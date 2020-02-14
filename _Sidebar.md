@@ -11,8 +11,8 @@
 ### PH5 Structure
 * [PH5 Structure](https://github.com/PIC-IRIS/PH5/wiki/PH5-Structure)
   * [Experiment Group](https://github.com/PIC-IRIS/PH5/wiki/Experiment-group)
-  * [Receivers Group](https://github.com/PIC-IRIS/PH5/wiki/Receivers-Group)
-  * [Responses Group](https://github.com/PIC-IRIS/PH5/wiki/Responses-Group)
-  * [Sorts Group](https://github.com/PIC-IRIS/PH5/wiki/Sorts-Group)
-  * [Reports Group](https://github.com/PIC-IRIS/PH5/wiki/Reports-Group)
+    * [Receivers Group](https://github.com/PIC-IRIS/PH5/wiki/Receivers-Group)
+    * [Responses Group](https://github.com/PIC-IRIS/PH5/wiki/Responses-Group)
+    * [Sorts Group](https://github.com/PIC-IRIS/PH5/wiki/Sorts-Group)
+    * [Reports Group](https://github.com/PIC-IRIS/PH5/wiki/Reports-Group)
 
