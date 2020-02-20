@@ -7,7 +7,8 @@ The master.ph5 file contains much of the metadata as well as links to the mini.p
 <u>A master.ph5 file contains 6 HDF5 groups:</u>
 * master.ph5
     * [Experiment_g](https://github.com/PIC-IRIS/PH5/wiki/Experiment-group)
-        * Experiment level metadata
+        * Experiment_t
+          * Experiment level metadata
         * Maps_g
         * [Receivers_g](https://github.com/PIC-IRIS/PH5/wiki/Receivers-Group)
             * Holds trace data, metadata related to trace data, and links to the miniPH5_#####.ph5 files containing timeseries data.
