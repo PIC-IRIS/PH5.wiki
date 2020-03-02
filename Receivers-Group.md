@@ -25,6 +25,7 @@ The receivers group holds trace data, metadata related to trace data, and links 
     * Receiver_t [The receiver table gives the orientation of the sensor]
         * orientation
             * description_s [string 1024]
+            * channel_number_i [int 8]
             * azimuth
                 * value_f [float 32]
                 * units_s [string 16]
