@@ -22,7 +22,10 @@ Below are instructions for installing PH5 with Anaconda. PH5 has several [system
 * Add the conda-forge channel to your Anaconda configuration by running `conda config --add channels conda-forge`
 * Create a new Anaconda Virtual Environment for ph5 by running `conda create -q --name=ph5 python=2.7`
 * Set the Restore Free Channel flag to True by running `conda config --set restore_free_channel true` _(only necessary for users of Conda version 4.7+)_
-* Install PH5 dependencies into the environment from the PH5 directory created by git by running `conda env update --name=ph5 -f=/path/to/ph5/environment.yml`
+* Install PH5 **one** of the dependency sets into the environment from the PH5 directory created by git by running:
+    * For full installation **with GUI** packages `conda env update --name=ph5 -f=/path/to/ph5/environment-gui.yml`
+      ##### OR
+    * For core installation **without GUI** packages `conda env update --name=ph5 -f=/path/to/ph5/environment.yml`
 * Source the newly created ph5 environment by running `conda activate ph5` (note: you must be using bash as your shell for this to work)
 * Install the PH5 python package by running `pip install -e .` in the cloned PH5 project root directory.
 
