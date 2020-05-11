@@ -17,6 +17,6 @@ The master.ph5 file contains much of the metadata as well as links to the mini.p
         * [Responses_g](https://github.com/PIC-IRIS/PH5/wiki/Responses-Group)
             * Contains information about instrument response including both data logger and sensor.
         * [Sorts_g](https://github.com/PIC-IRIS/PH5/wiki/Sorts-Group)
-            * Contains the experiment and event geometry as well as all the metadata needed to tie everything together.
+            * Contains the experiment geometry (array and event) as well as all the metadata needed to tie everything together.
 
     
