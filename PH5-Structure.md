@@ -4,7 +4,7 @@ PH5 is built using multiple HDF5 files. It contains a master.ph5 file and a numb
 
 The master.ph5 file contains much of the metadata as well as links to the mini.ph5 files. The miniPH5_#####.ph5 files contain the actual timeseries data. The number of miniPH5_#####.ph5 files in a given archive depends on the data volume.
 
-<u>A master.ph5 file contains 6 HDF5 groups:</u>
+A master.ph5 file contains 6 HDF5 groups (_g):
 * **master.ph5**
     1.  [Experiment_g](https://github.com/PIC-IRIS/PH5/wiki/Experiment-group)
         * Experiment_t
