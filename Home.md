@@ -12,7 +12,7 @@ PH5 is a unified archiving format designed to make archival and retrieval of dat
 
 ### Why HDF5?
 
-The strengths of HDF5 make it an attractive model for an active source archival data format.
+The strengths of HDF5 make it an attractive model for an active source archival data format:
 
 * Extensible and portable, allowing it to evolve and operate on a variety of platforms through a number of programming interfaces
 * Self describing and allows direct access to parts of the file without the need to parse the entire file
