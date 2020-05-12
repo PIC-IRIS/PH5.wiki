@@ -1,6 +1,6 @@
 ### Experiment Group ###
 
-The Experiment_g contains a table holding all of the high level metadata to describe an experiment. This includes metadata such as experiment name, description, PI's, institutions, network code, and location. A detailed description follows.
+The Experiment_g contains a table (_t) holding all of the high level metadata to describe an experiment. This includes information such as experiment name, description, PI's institutions, network code, and experiment location. Information in this table is later used when extracting metadata in form of stationXML or filling in some of the data header fields (e.g. miniseed data network code field). 
 
 * Experiment_g
     * Experiment_t
