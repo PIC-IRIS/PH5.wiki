@@ -5,10 +5,10 @@ This wiki contains information on requirements, installation instructions, usage
 ### What is PH5
 PH5 is the [PASSCAL Instrument Center](https://www.passcal.nmt.edu/) recommended archival format for active, passive, and mixed source seismological data sets. PASSCAL has transitioned to PH5, PASSCAL's implementation of the Hierarchical Data Format, version 5 (HDF5) data model, as the preferred archival format.
 
-A PH5 experiment is built using multiple HDF5 files. The complete set contains a master.ph5 file and a number of
-miniPH5_#####.ph5 files. The master.ph5 file contains much of the metadata as well as links to the miniPH5_#####.ph5 files that contain the actual timeseries data.
+A PH5 experiment is built using multiple HDF5 files. A full archive contains a master.ph5 file and a number of
+miniPH5_#####.ph5 files. The master.ph5 file stores the metadata as well as links to the miniPH5_#####.ph5 files. The actual time series data is stored in miniPH5_#####.ph5. 
 
-PH5 is a unified archiving format designed to make archival and retrieval of data as simple as possible. PH5's architecture also allows for quick editing of experiment metadata. This is because metadata is separated from the rest of the data allowing the metadata data to be updated and edited without having to reprocess and transmit the entire dataset of an experiment.
+PH5 is a unified archiving format designed to make archival and retrieval of data as simple as possible. PH5's architecture also allows for quick editing of experiment metadata. This is because metadata is separated from the rest of the data allowing the metadata data to be updated and edited without having to reprocess the entire dataset.
 
 ### Why HDF5?
 
