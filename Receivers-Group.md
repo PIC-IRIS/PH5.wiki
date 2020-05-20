@@ -1,12 +1,12 @@
 ### Receivers Group ###
 
-The receivers group holds trace data, metadata related to trace data, and links to the miniPH5_#####.ph5 files containing timeseries data.
+The receivers group holds trace data, metadata related to trace data, and links to the miniPH5_#####.ph5 files containing trace data (timeseries).
 
 * Receivers_g
     * Index_t [this table keeps track of references to external data]
-        * external_filename_s [string 32]
-        * hdf5_path_s [string 64]
-        * serial_number_s [string 64]
+        * external_filename_s = miniPH5 file name that holds the data [string 32] 
+        * hdf5_path_s = Path to the Das_g_**** which holds the das tables and address to the raw file [string 64]
+        * serial_number_s = das serial number [string 64]
         * start_time
             * ascii_s [string 32]
             * epoch_l [int 64]
@@ -32,16 +32,16 @@ The receivers group holds trace data, metadata related to trace data, and links 
             * dip
                 * value_f [float 32]
                 * units_s [string 16]
-    * Time_t [The time table holds information to time correct a data logger that has a free running oscillator.]
+    * Time_t [The time table holds information to time correct a data logger that has a free running oscillator (rt125 aka Texan).]
         * description_s [string 1024]
-        * offset_d [float 64]
-        * slope_d [float 64]
+        * offset_d = Total drift time [float 64]
+        * slope_d = Drift rate from the rt125 data files [float 64]
         * das
             * serial_number_s [string 64]
             * model_s [string 64]
             * manufacturer_s [string 64]
             * notes_s [string 1024]
-        * start_time
+        * start_time (TTime on rt125; time of the texan when programed)
             * ascii_s [string 32]
             * epoch_l [int 64]
             * micro_seconds_i [int 32]
