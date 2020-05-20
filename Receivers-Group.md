@@ -51,8 +51,8 @@ The receivers group holds trace data, metadata related to trace data, and links 
             * epoch_l [int 64]
             * micro_seconds_i [int 32]
             * type_s [string 8]
-    * Das_g_xxxxx [The das group holds data from a given data logger, or station.]
-        * Das_t [The das table holds information about the data from a given data logger.]
+    * Das_g_xxxxx [The das group holds data from a given data logger. Table references are held in the Das_t table, while the raw timeseries data is stored in data array (array_a) and state of health array (SOH_a)]
+        * Das_t [The das table holds references to the raw data file from a given data logger and its state of health file]. 
             * array_name_SOH_a [string 16]
             * array_name_data_a [string 16]
             * array_name_event_a [string 16]
