@@ -4,7 +4,7 @@ Refer to the documentation below to learn how to create a PH5 experiment. If you
 
 | Document      | Description   | 
 | ------------- |-------------|
-| [PH5 Long Documentation](https://www.passcal.nmt.edu/webfm_send/3039) | This complete guide will walk you through generating a PH5 archive for both active and mixed mode experiments. |
+| [PH5 Long Documentation](https://www.passcal.nmt.edu/webfm_send/3065) | This complete guide will walk you through generating a PH5 archive for both active and mixed mode experiments. |
 | [PH5 in a Nutshell](https://www.passcal.nmt.edu/webfm_send/3040) | This abbreviated guide will walk you through creating the directories and adding data to the PH5 archive, formatting and loading metadata, calculating derived tables and loading responses and validating |
 
 # Validating a PH5 Experiment
