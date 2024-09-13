@@ -4,6 +4,7 @@
 * [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions)
 ### Using PH5
 * [Creating, Validating and Archiving PH5 Experiments](https://github.com/PIC-IRIS/PH5/wiki/PH5-Creating-Validating-and-Archiving)
+  * [Tips for building PH5s](https://github.com/PIC-IRIS/PH5/wiki/PH5-Essential-Terminology-and-Tips)
 * [PH5 Commands](https://github.com/PIC-IRIS/PH5/wiki/PH5-Commands)
 * [PH5 Web Services](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services)
   * [Common Shot Gather Example](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services-Shot-Gather)
