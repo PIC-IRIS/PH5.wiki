@@ -4,7 +4,6 @@
 * [Installation Instructions](https://github.com/PIC-IRIS/PH5/wiki/Installation-Instructions)
 ### Using PH5
 * [Creating, Validating and Archiving PH5 Experiments](https://github.com/PIC-IRIS/PH5/wiki/PH5-Creating-Validating-and-Archiving)
-  * [Loading Custom Data into PH5](https://github.com/PIC-IRIS/PH5/wiki/Using-Obspy-to--load-data-into-PH5)
 * [PH5 Commands](https://github.com/PIC-IRIS/PH5/wiki/PH5-Commands)
 * [PH5 Web Services](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services)
   * [Common Shot Gather Example](https://github.com/PIC-IRIS/PH5/wiki/PH5-Web-Services-Shot-Gather)
