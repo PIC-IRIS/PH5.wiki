@@ -20,7 +20,7 @@ Commands are executed by typing the name of a command & command options in the t
 | set_deploy_pickup_times | A command line utility to set deploy and pickup times based on loaded time series data.| 
 | set_n_i_response | A command line utility to reference the correct response information where multiple families of ph5 files have been merged.| 
 | sort_recv_kef, sort_shot_kef | Sort an array table kef file or event table kef file by station or shot id. 
-| unsimpleton | A command line utility to link fairfield SEG-D file names that expose information about the contents of the file, ie. makes file names for carbon units.| 
+| unsimpleton | A command line utility to link Fairfield SEG-D file names that expose information about the contents of the file, ie. makes file names for carbon units.| 
 
 ## PH5 Data and Metadata Ingestion
 | Program       | Description   | 
@@ -33,13 +33,13 @@ Commands are executed by typing the name of a command & command options in the t
 | keftoph5 | A command line program to load a KEF file into a family of ph5 files.     |
 | noven | Read in meta-data in csv format and perform initial quality control. Produces kitchen exchange format (KEF) files that can be loaded directly into a family of ph5 files.      |
 | pforma    | Load raw data files into a family of ph5 files. Works with texan raw, rt-130 raw, and fairfield SEG-D files. Runs conversions in parallel to process largish data sets. To process a small data set use the command line programs | 
-| ph5_merge_helper | A utility program to aid merging multiple families of ph5 files possibly from multiple deployment and processing sites.     |
+| ph5_merge_helper | A utility program to aid merging multiple families of ph5 files possibly from multiple deployment and processing sites. DEPRECATED     |
 | recreate_external_references | Recreate external references in master ph5 file to time series data in external (mini) ph5 files from index of loaded data contained in master file.      |
-| reporttoph5 | Load a document (.pdf, .docx, .png, etc.) into the PH5 Report_g |
+| reporttoph5 | Load a document (.pdf, .docx, .png, etc.) into the PH5 Report_g.  Do not use, submit report files separately. |
 | resp_load | Creates a CSV template for and loads RESP files into PH5      |
 | seg2toph5 | A command line program to load SEG-2 files from Geometrics StrataVisors into a family of ph5 files.     |
-| segdtoph5 | A command line program to load Fairfield nodal SEG-D files from 1-C and 3-C nodes into a family of ph5 files.|
-| segytoph5 | A command line program to load SEG-Y data into a family of ph5 files.      |
+| segdtoph5 | A command line program to load Fairfield or SmartSolo nodal SEG-D files from 1-C and 3-C nodes into a family of ph5 files.|
+| segytoph5 | A command line program to load SEG-Y data into a family of ph5 files.   DEPRECATED.   |
 | sort_kef_gen | Create a cross reference KEF file between loaded time series data and station meta-data.      |
 | time_kef_gen | Calculate clock drift from texan data previously loaded into a family of ph5 files and produce a kitchen exchange format (KEF) file containing clock correction information. The KEF file can then be loaded directly into the family of ph5 files.      |
 
@@ -52,13 +52,13 @@ Commands are executed by typing the name of a command & command options in the t
 | ph5toms | Extract MSEED or SAC from a family of ph5 files.|
 | ph5tostationxml | Extract station meta-data in stationXML or kml formats.|
 | ph5torec | Extract SEG-Y from a family of ph5 files in receiver order.|
-| ph5view | View data from a family of ph5 files in receiver or shot order and output as SEG-Y. BETA|
+| ph5view | View data from a family of ph5 files in receiver or shot order and output as SEG-Y. DEPRECATED|
 
 ## PH5 Data and Metadata QC
 | Program       | Description   | 
 | ------------- |-------------|
 | cross_check_event_array_data   | Attempts to cut data for each station and each shot and reports results. Used to find stations with missing data.| 
-| dumpfair   | Dump the headers from a fairfield SEG-D file. | 
+| dumpsegd   | Dump the headers from a Fairfield or SmartSolo SEG-D file. | 
 | dumpsegy  | Dump the headers from a SEG-Y file. | 
 | dumpsac   | Dump the headers from a SAC file. | 
 | keftokml   | A command line utility to view station and event geometries in google earth using array and event KEF files. Produces KML files. | 
@@ -68,7 +68,7 @@ Commands are executed by typing the name of a command & command options in the t
 | csvtokef  | A command line utility used to convert a CSV file to KEF. | 
 | ph5_total  | Report size of each member in a family of ph5 files. |
 | ph5_validate | Runs set of QC checks on the PH5 archive. |
-| ph5view   | A program to view data in receiver or shot order from a family of ph5 files. Can produce SEG-Y as output. BETA| 
+| ph5view   | A program to view data in receiver or shot order from a family of ph5 files. Can produce SEG-Y as output. DEPRECATED | 
 
 ## Developers Tools
 | Program       | Description   | 
